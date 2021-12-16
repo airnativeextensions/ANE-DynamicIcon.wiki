@@ -1,7 +1,5 @@
 
 
-## Packaging
-
 In order to change the contents of your IPA after packaging, we need to extract the IPA, change the contents (in particular the `Info.plist` file) and then importantly package and **sign** the IPA again. 
 
 If we don't correctly resign the application then it will be rejected by the AppStore (or when installing a debug IPA).

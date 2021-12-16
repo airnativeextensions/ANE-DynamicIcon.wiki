@@ -1,5 +1,4 @@
 
-### Changing Icon
 
 To change the application icon use the `setAlternateIconName()` function and pass the name of the icon you wish to use.
 

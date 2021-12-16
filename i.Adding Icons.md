@@ -1,6 +1,5 @@
 
 
-## Adding Icons
 
 In order to add icons to your application you firstly need to create the icon png assets. 
 
